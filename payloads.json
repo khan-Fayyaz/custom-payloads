@@ -23,13 +23,13 @@
     },
     {
       "name": "onionhen",
-      "filename": "onionhen_v1.0.0-beta2.elf",
-      "url": "https://khan-fayyaz.github.io/custom-payloads/payloads/onionhen_v1.0.0-beta2.elf",
+      "filename": "onionhen_nightly-2026-12-05.elf",
+      "url": "https://khan-fayyaz.github.io/custom-payloads/payloads/onionhen_nightly-2026-12-05.elf",
       "source": "https://github.com/aydencharles/onionHEN/releases",
-      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "source_direct": "https://github.com/aydencharles/onionHEN/releases/download/nightly-2026-12-05/OnionHEN.elf",
       "description": "Yet another HEN enabler for jailbroken PS5",
-      "last_update": "2026-12-03",
-      "version": "v1.0.0-beta2"
+      "last_update": "2026-12-04",
+      "version": "nightly-2026-12-05"
     }
   ]
 }
