@@ -3,13 +3,13 @@
   "payloads": [
     {
       "name": "shadowmountplus",
-      "filename": "shadowmountplus_1.7beta13.elf",
-      "url": "https://khan-fayyaz.github.io/custom-payloads/payloads/shadowmountplus_1.7beta13.elf",
+      "filename": "shadowmountplus_1.17beta13b.elf",
+      "url": "https://khan-fayyaz.github.io/custom-payloads/payloads/shadowmountplus_1.17beta13b.elf",
       "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta13/ShadowMountPlus_1.7beta13.zip",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
       "description": "automated background auto-mounter payload for ps5 games",
-      "last_update": "2026-12-22",
-      "version": "1.7beta13"
+      "last_update": "2026-12-23",
+      "version": "1.17beta13b"
     },
     {
       "name": "kstuff",
